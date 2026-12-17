@@ -1,0 +1,271 @@
+
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Upptäck konstens historia från förhistorisk tid till modern digital konst.">
+
+    <title>Konst genom tiderna</title>
+
+    <link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+
+    <!-- Navigering -->
+    <nav class="navbar" aria-label="Huvudmeny">
+        <div class="nav-container">
+            <a href="index.html" class="logo">KONSTHISTORIA</a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="1600.html">1600-talet</a></li>
+                <li><a href="Utdödadjur.html">Utdöda djur</a></li>
+                <li><a href="1800.html">Maskiner</a></li>
+                <li><a href="Filmer.html">Filmer</a></li>
+                <li><a class="active" href="Konst.html" aria-current="page">Konst</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+
+        <!-- Startsida -->
+        <header class="hero">
+            <div class="hero-content">
+                <p class="hero-subtitle">EN RESA GENOM HISTORIEN</p>
+
+                <h1>Konst genom tiderna</h1>
+
+                <p>
+                    Från de första grottmålningarna till dagens digitala
+                    konst. Upptäck hur människans kreativitet har
+                    förändrats genom tusentals år.
+                </p>
+
+                <a href="#historia" class="hero-button">
+                    Upptäck konsthistorien ↓
+                </a>
+            </div>
+        </header>
+
+        <!-- Introduktion -->
+        <section class="intro">
+            <h2>Konstens utveckling</h2>
+
+            <p>
+                Konst har funnits i tusentals år och har förändrats mycket
+                genom historien. Människor har använt konst för att uttrycka
+                känslor, berätta historier och visa hur samhället såg ut.
+                Här kan du läsa om konstens utveckling från forntiden till
+                2000-talet.
+            </p>
+        </section>
+
+        <!-- Konsthistoria -->
+        <section class="history" id="historia">
+
+            <div class="section-heading">
+                <p class="section-subtitle">FRÅN FORNTID TILL NUTID</p>
+                <h2>Konstens tidslinje</h2>
+                <p>Utforska några av historiens viktigaste konstperioder.</p>
+            </div>
+
+            <div class="art-grid">
+
+                <!-- Förhistorisk konst -->
+                <article class="art-card">
+                    <img src="grottmalning.jpg"
+                         alt="Förhistoriska grottmålningar"
+                         loading="lazy">
+
+                    <div class="card-content">
+                        <span class="period">40 000–3 000 f.Kr.</span>
+                        <h3>Förhistorisk konst</h3>
+
+                        <p>
+                            Den äldsta konsten skapades av människor som
+                            målade på grottväggar. De målade ofta djur,
+                            jaktscener och människor. Färgerna kom från
+                            naturliga material som jord och kol.
+                            Ett känt exempel är grottmålningarna i
+                            Lascaux i Frankrike.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Egyptisk konst -->
+                <article class="art-card">
+                    <img src="egyptisk_konst.jpg"
+                         alt="Egyptiska väggmålningar"
+                         loading="lazy">
+
+                    <div class="card-content">
+                        <span class="period">Ca 3 000–30 f.Kr.</span>
+                        <h3>Egyptisk konst</h3>
+
+                        <p>
+                            I det gamla Egypten handlade konsten mycket
+                            om faraoner, gudar och livet efter döden.
+                            Man skapade statyer, pyramider och målningar
+                            i gravar. Människor målades ofta med huvudet
+                            från sidan och kroppen framifrån.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Grekisk konst -->
+                <article class="art-card">
+                    <img src="grekisk_konst.jpg"
+                         alt="Grekisk skulptur"
+                         loading="lazy">
+
+                    <div class="card-content">
+                        <span class="period">800–146 f.Kr.</span>
+                        <h3>Grekisk konst</h3>
+
+                        <p>
+                            Grekerna var kända för sina skulpturer av
+                            människor och gudar. De försökte skapa
+                            perfekta kroppar med realistiska proportioner.
+                            De byggde också stora tempel och dekorerade
+                            keramik med olika bilder.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Romersk konst -->
+                <article class="art-card">
+                    <img src="romersk_konst.jpg"
+                         alt="Romersk mosaik"
+                         loading="lazy">
+
+                    <div class="card-content">
+                        <span class="period">500 f.Kr.–476 e.Kr.</span>
+                        <h3>Romersk konst</h3>
+
+                        <p>
+                            Romarna inspirerades mycket av den grekiska
+                            konsten. De skapade realistiska porträtt,
+                            väggmålningar och mosaiker. De byggde även
+                            stora byggnader med valv och kupoler.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Barocken -->
+                <article class="art-card">
+                    <img src="barocken.jpg"
+                         alt="Målning från barocken"
+                         loading="lazy">
+
+                    <div class="card-content">
+                        <span class="period">1600-talet</span>
+                        <h3>Barocken</h3>
+
+                        <p>
+                            Under 1600-talet blev barocken en populär
+                            konststil. Konsten hade starka färger,
+                            dramatiska motiv och stora kontraster mellan
+                            ljus och mörker. Kända konstnärer var
+                            Rembrandt och Caravaggio.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Impressionismen -->
+                <article class="art-card">
+                    <img src="impressionism.jpg"
+                         alt="Impressionistisk målning"
+                         loading="lazy">
+
+                    <div class="card-content">
+                        <span class="period">1800-talet</span>
+                        <h3>Impressionismen</h3>
+
+                        <p>
+                            Impressionisterna ville fånga ljus, färger
+                            och ögonblick. De använde ofta synliga
+                            penseldrag och målade naturen och vardagslivet.
+                            Claude Monet var en av de mest kända
+                            konstnärerna.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Modern konst -->
+                <article class="art-card">
+                    <img src="modern_konst.jpg"
+                         alt="Modern abstrakt konst"
+                         loading="lazy">
+
+                    <div class="card-content">
+                        <span class="period">1900-talet</span>
+                        <h3>Modern konst</h3>
+
+                        <p>
+                            Under 1900-talet började konstnärer
+                            experimentera med nya sätt att skapa konst.
+                            Allt behövde inte längre se verkligt ut.
+                            Abstrakt konst, surrealism och popkonst
+                            blev populära. Pablo Picasso och Andy Warhol
+                            var två kända konstnärer.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Digital konst -->
+                <article class="art-card">
+                    <img src="digital_konst.jpg"
+                         alt="Modern digital konst"
+                         loading="lazy">
+
+                    <div class="card-content">
+                        <span class="period">2000-talet</span>
+                        <h3>Digital konst</h3>
+
+                        <p>
+                            På 2000-talet har tekniken förändrat konsten.
+                            Idag kan människor skapa konst med datorer,
+                            digitala ritprogram och artificiell intelligens.
+                            Även graffiti, fotografi och installationer
+                            är vanliga konstformer.
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Sammanfattning -->
+        <section class="summary">
+            <div class="summary-content">
+                <p class="section-subtitle">EN KREATIV HISTORIA</p>
+
+                <h2>Konsten förändras – men kreativiteten består</h2>
+
+                <p>
+                    Konsten har utvecklats från enkla grottmålningar
+                    till avancerad digital konst. Förr handlade konst
+                    ofta om religion, gudar och kungar. Idag handlar
+                    den också om personliga känslor, fantasi, teknik
+                    och samhällsfrågor.
+                </p>
+
+                <a href="#historia" class="summary-button">
+                    Tillbaka till början ↑
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Sidfot -->
+    <footer>
+        <p>Konst genom tiderna | En resa genom konstens historia</p>
+    </footer>
+
+</body>
+</html>
